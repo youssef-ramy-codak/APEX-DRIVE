@@ -1,0 +1,6 @@
+{
+  "name": "ApexDrive Global - قطع غيار السيارات العالمية",
+  "description": "منصة عالمية فائقة التطور لتسوق قطع غيار السيارات الأصلية وأنظمة الأداء الرياضي مع فحص توافق المركبات وشحن دولي سريع ودعم للغتين العربية والإنجليزية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
